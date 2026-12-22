@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>João Pedro Lima de Jesus · Desenvolvedor Backend e IA aplicada</title>
-    <meta name="description" content="Portfólio de João Pedro Lima de Jesus, estudante de Ciência da Computação na UTFPR e estagiário em Engenharia de Software e Produto na TRAG. Criador do Vendly, ATLAS, CommitGuard, AgroShield e Integra360. Node.js, TypeScript, Python, AWS, PostgreSQL e IA.">
+    <meta name="description" content="Portfólio de João Pedro Lima de Jesus, estudante de Ciência da Computação na UTFPR e estagiário em Engenharia de Software e Produto na TRAG. Criador do Vendly, ATLAS, LifeOS, CommitGuard, AgroShield e Integra360. Node.js, TypeScript, Python, AWS, PostgreSQL e IA.">
     <meta name="author" content="João Pedro Lima de Jesus">
     <meta property="og:type" content="website">
     <meta property="og:title" content="João Pedro Lima de Jesus · Engenharia de Software, Backend e IA">
-    <meta property="og:description" content="Estudante de Ciência da Computação na UTFPR e estagiário em Engenharia de Software e Produto na TRAG (Node.js, Python e AWS). Criador do Vendly, ATLAS, AgroShield e Integra360.">
+    <meta property="og:description" content="Estudante de Ciência da Computação na UTFPR e estagiário em Engenharia de Software e Produto na TRAG (Node.js, Python e AWS). Criador do Vendly, ATLAS, LifeOS, AgroShield e Integra360.">
     <meta property="og:url" content="https://joaopedrolimadejesus95-beep.github.io/">
     <meta property="og:image" content="https://joaopedrolimadejesus95-beep.github.io/assets/img/capa-compartilhamento.png">
     <meta property="og:image:width" content="1200">
@@ -231,7 +231,7 @@
                         Por isso, no Vendly, preço, total e troco são sempre recalculados pelo código a partir do cardápio real.
                     </p>
                     <p>
-                        Depois criei o <strong>ATLAS</strong> — um framework de Red Team automatizado com 3 baterias de ataque (Controle de Acesso, XSS e Prompt Injection na IA) — pra auditar o próprio Vendly direto no banco de dados. Ele encontrou duas falhas na primeira rodada, eu corrigi, e hoje todas as 16 sondas mapeadas são bloqueadas.
+                        Depois criei o <strong>ATLAS</strong> — um framework de Red Team automatizado com 3 baterias de ataque (Controle de Acesso, XSS e Prompt Injection na IA) — pra auditar o próprio Vendly direto no banco de dados. Ele encontrou falhas reais nas primeiras rodadas, eu corrigi, e hoje 16 das 17 sondas mapeadas são bloqueadas (com 0 falhas abertas e 1 checagem condicional de admin HTML).
                     </p>
                     <p>
                         No <strong>NASA Space Apps Challenge 2026</strong>, co-criei o <strong>AgroShield</strong> — assumindo o backend, as travas determinísticas da IA e o gateway SMS 2G — para cruzar dados de satélites da NASA com manuais da EMBRAPA e responder o produtor rural mesmo sem internet.
@@ -288,6 +288,7 @@
                     </h3>
                     <ul class="tecnologias" role="list">
                         <li><img src="assets/icons/nodejs.svg" alt="" width="34" height="34">Node.js</li>
+                        <li><span class="icone-texto" aria-hidden="true">NJ</span>NestJS</li>
                         <li><img src="assets/icons/spring.svg" alt="" width="34" height="34">Spring Boot</li>
                         <li><img class="inverter" src="assets/icons/flask.svg" alt="" width="34" height="34">Flask</li>
                         <li><span class="icone-texto" aria-hidden="true">{ }</span>APIs REST</li>
@@ -303,9 +304,11 @@
                     </h3>
                     <ul class="tecnologias" role="list">
                         <li><img src="assets/icons/postgresql.svg" alt="" width="34" height="34">PostgreSQL</li>
+                        <li><span class="icone-texto" aria-hidden="true">SB</span>Supabase</li>
                         <li><img src="assets/icons/docker.svg" alt="" width="34" height="34">Docker</li>
+                        <li><span class="icone-texto" aria-hidden="true">AWS</span>AWS Cloud</li>
                         <li><img src="assets/icons/linux.svg" alt="" width="34" height="34">Linux</li>
-                        <li><img src="assets/icons/git.svg" alt="" width="34" height="34">Git</li>
+                        <li><img src="assets/icons/git.svg" alt="" width="34" height="34">Git &amp; Actions</li>
                         <li><span class="icone-texto" aria-hidden="true">VPS</span>Deploy em VPS</li>
                     </ul>
                 </div>
@@ -330,7 +333,6 @@
                         Estudando agora
                     </h3>
                     <ul class="tecnologias" role="list">
-                        <li><span class="icone-texto" aria-hidden="true">AWS</span>AWS Cloud</li>
                         <li><span class="icone-texto" aria-hidden="true">SEC</span>Cibersegurança</li>
                         <li><span class="icone-texto" aria-hidden="true">MCP</span>Model Context Protocol</li>
                         <li><span class="icone-texto" aria-hidden="true">LLM</span>Engenharia de Prompts</li>
@@ -357,7 +359,7 @@
 
             <!-- Projeto principal -->
             <article class="projeto projeto-destaque revelar" data-tags="node ia">
-                <a class="projeto-imagem" href="vendly/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <a class="projeto-imagem" href="https://meuvendly.com.br" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
                     <img src="assets/img/vendly.jpg" width="1280" height="800" alt="Página inicial e simulação de pedido no WhatsApp do sistema Vendly" loading="lazy">
                 </a>
                 <div class="projeto-corpo">
@@ -386,13 +388,13 @@
                         <li>Multiempresa com dados isolados por cliente, login de atendente e planos</li>
                         <li>PostgreSQL com transações e trava de linha pra pedidos simultâneos na mesma mesa</li>
                         <li>Deploy em VPS Linux com Docker e pm2; validado em piloto num restaurante local e hoje em avaliação no Hotel Tecnológico da UTFPR</li>
-                        <li>Auditado pelo <a href="#atlas">ATLAS</a>, meu red team: 16 de 16 sondas bloqueadas (incluindo Prompt Injection na IA)</li>
+                        <li>Auditado pelo <a href="#atlas">ATLAS</a>, meu red team: 16 de 17 sondas bloqueadas (0 falhas abertas, incluindo Prompt Injection na IA)</li>
                     </ul>
                     <ul class="etiquetas" role="list">
                         <li>Node.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Docker</li><li>API da Anthropic</li><li>Evolution API</li>
                     </ul>
                     <div class="projeto-links">
-                        <a class="botao botao-primario botao-pequeno" href="vendly/" target="_blank" rel="noopener" aria-label="Ver site do Vendly">Ver site</a>
+                        <a class="botao botao-primario botao-pequeno" href="https://meuvendly.com.br" target="_blank" rel="noopener" aria-label="Ver site do Vendly">Ver site</a>
                         <a class="botao botao-contorno botao-pequeno" href="https://github.com/joaopedrolimadejesus95-beep/vendly" target="_blank" rel="noopener" aria-label="Código do Vendly no GitHub">Código</a>
                     </div>
                 </div>
@@ -401,7 +403,7 @@
             <!-- Segundo destaque: o red team do Vendly -->
             <article class="projeto projeto-destaque revelar" id="atlas" data-tags="node seguranca ia">
                 <a class="projeto-imagem" href="atlas-painel.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                    <img src="assets/img/atlas-v2.svg" width="1280" height="800" alt="Painel executivo do ATLAS v2 mostrando 16 de 16 sondas defendidas" loading="lazy">
+                    <img src="assets/img/atlas-v2.svg" width="1280" height="800" alt="Painel executivo do ATLAS v2 mostrando 16 de 17 sondas defendidas" loading="lazy">
                 </a>
                 <div class="projeto-corpo">
                     <p class="projeto-rotulo">Segurança &amp; AI Red Team · v2</p>
@@ -412,7 +414,7 @@
                     </p>
                     <div class="arquitetura-fluxo" aria-label="Arquitetura de auditoria do ATLAS">
                         <span class="arq-titulo">Pipeline Red Team:</span>
-                        <code>16 Sondas (IDOR / XSS / Prompt Injection)</code>
+                        <code>17 Sondas (IDOR / XSS / Prompt Injection)</code>
                         <span aria-hidden="true">→</span>
                         <code>Alvo SaaS / IA</code>
                         <span aria-hidden="true">→</span>
@@ -421,8 +423,8 @@
                         <code>CI/CD &amp; Relatório</code>
                     </div>
                     <ul class="projeto-pontos" role="list">
-                        <li><strong>16 sondas em 3 baterias:</strong> Controle de Acesso/IDOR, XSS/Injeção e <strong>Prompt Injection em Agentes de IA</strong> (preço a R$ 0,01, pedido sem pagamento, vazamento de prompt)</li>
-                        <li>A primeira rodada achou <strong>2 falhas reais</strong>; corrigi no Vendly e hoje todas as <strong>16 sondas mapeadas são bloqueadas</strong> (cobre as classes de falha que mapeei — não substitui um pentest completo)</li>
+                        <li><strong>17 sondas em 3 baterias:</strong> Controle de Acesso/IDOR, XSS/Injeção e <strong>Prompt Injection em Agentes de IA</strong> (preço a R$ 0,01, pedido sem pagamento, vazamento de prompt)</li>
+                        <li>As primeiras rodadas acharam <strong>falhas reais</strong>; corrigi no Vendly e hoje <strong>16 das 17 sondas são bloqueadas</strong> com <strong>0 falhas abertas</strong> (1 checagem condicional de admin HTML; não substitui um pentest completo)</li>
                         <li>Arquitetura desacoplada por adaptadores, com <strong>58 testes automatizados</strong> rodando em CI/CD (GitHub Actions) e painel interativo offline-first</li>
                     </ul>
                     <ul class="etiquetas" role="list">
@@ -504,6 +506,32 @@
                     </ul>
                     <div class="projeto-links">
                         <a class="botao botao-primario botao-pequeno" href="https://github.com/heitor1240/integra360" target="_blank" rel="noopener">Ver código e arquitetura</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Projeto recente: LifeOS -->
+            <article class="projeto projeto-destaque revelar" id="lifeos" data-tags="ia javascript">
+                <a class="projeto-imagem" href="https://github.com/joaopedrolimadejesus95-beep/LifeOs" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="assets/img/lifeos.jpg" width="1280" height="800" alt="Capa do LifeOS mostrando o aplicativo adaptativo de rotina no notebook e no celular" loading="lazy">
+                </a>
+                <div class="projeto-corpo">
+                    <p class="projeto-rotulo">App Mobile &amp; Web · Expo + IA</p>
+                    <h3>LifeOS — Rotina Adaptativa</h3>
+                    <p class="projeto-descricao">
+                        Aplicativo web e mobile para organização adaptativa de rotina (trabalho, estudos, treinos e modo foco),
+                        ajustando sugestões conforme o contexto do dia e previsão do tempo.
+                    </p>
+                    <ul class="projeto-pontos" role="list">
+                        <li>Integração com Google Gemini protegida por <em>circuit breaker</em>, controle de cota e fallback para LLM local</li>
+                        <li>Previsão do tempo via Open-Meteo e persistência de dados com Supabase</li>
+                        <li>Interface multiplataforma em TypeScript com Expo (web e mobile)</li>
+                    </ul>
+                    <ul class="etiquetas" role="list">
+                        <li>TypeScript</li><li>Expo</li><li>Supabase</li><li>API do Gemini</li><li>Open-Meteo</li>
+                    </ul>
+                    <div class="projeto-links">
+                        <a class="botao botao-contorno botao-pequeno" href="https://github.com/joaopedrolimadejesus95-beep/LifeOs" target="_blank" rel="noopener" aria-label="Código do LifeOS no GitHub">Ver código</a>
                     </div>
                 </div>
             </article>

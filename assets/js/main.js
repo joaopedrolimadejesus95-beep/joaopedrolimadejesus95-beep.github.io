@@ -258,6 +258,17 @@ filtros.forEach((botao) => {
 
 const elementosRevelar = document.querySelectorAll(".revelar");
 
+function revelarVisiveis() {
+    const limite = window.innerHeight + 80;
+    elementosRevelar.forEach((el) => {
+        if (el.classList.contains("visivel")) return;
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= limite) {
+            el.classList.add("visivel");
+        }
+    });
+}
+
 if ("IntersectionObserver" in window) {
     const observadorRevelar = new IntersectionObserver(
         (entradas, observador) => {
@@ -268,9 +279,12 @@ if ("IntersectionObserver" in window) {
                 }
             });
         },
-        { threshold: 0.05 }
+        { threshold: 0.01, rootMargin: "0px 0px 80px 0px" }
     );
     elementosRevelar.forEach((el) => observadorRevelar.observe(el));
+    window.addEventListener("scroll", revelarVisiveis, { passive: true });
+    window.addEventListener("hashchange", revelarVisiveis);
+    revelarVisiveis();
 } else {
     elementosRevelar.forEach((el) => el.classList.add("visivel"));
 }
