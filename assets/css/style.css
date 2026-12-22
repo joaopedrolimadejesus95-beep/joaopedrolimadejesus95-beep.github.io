@@ -968,7 +968,8 @@ main, .rodape { margin-left: var(--lateral); }
 
 #certificacoes .certificados-grade {
     grid-template-columns: repeat(3, 1fr);
-    align-items: start;
+    grid-auto-rows: 1fr;
+    align-items: stretch;
 }
 
 .certificado {
