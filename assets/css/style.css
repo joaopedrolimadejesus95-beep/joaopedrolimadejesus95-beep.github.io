@@ -967,11 +967,9 @@ main, .rodape { margin-left: var(--lateral); }
 }
 
 #certificacoes .certificados-grade {
-    grid-template-columns: repeat(6, 1fr);
-    align-items: stretch;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
 }
-#certificacoes .certificado:nth-child(-n + 3) { grid-column: span 2; }
-#certificacoes .certificado:nth-child(n + 4) { grid-column: span 2; }
 
 .certificado {
     background: var(--cartao);
@@ -981,6 +979,7 @@ main, .rodape { margin-left: var(--lateral); }
     padding: 24px;
     word-break: break-word;
 }
+.cert-aws { --cor: #ff9900; }
 .cert-anthropic { --cor: #e07a5f; }
 .cert-google { --cor: #4285f4; }
 .cert-dio { --cor: #e4405f; }
