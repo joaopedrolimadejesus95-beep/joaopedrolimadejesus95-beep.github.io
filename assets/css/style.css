@@ -971,7 +971,7 @@ main, .rodape { margin-left: var(--lateral); }
     align-items: stretch;
 }
 #certificacoes .certificado:nth-child(-n + 3) { grid-column: span 2; }
-#certificacoes .certificado:nth-child(n + 4) { grid-column: span 3; }
+#certificacoes .certificado:nth-child(n + 4) { grid-column: span 2; }
 
 .certificado {
     background: var(--cartao);
