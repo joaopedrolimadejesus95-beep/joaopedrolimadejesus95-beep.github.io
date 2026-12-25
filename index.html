@@ -220,33 +220,24 @@
             <div class="sobre-grade">
                 <div class="sobre-texto revelar">
                     <p>
-                        Sou técnico em Análise e Desenvolvimento de Sistemas e hoje curso Ciência da Computação
+                        Sou técnico em Análise e Desenvolvimento de Sistemas e curso Ciência da Computação
                         na UTFPR, em Campo Mourão (PR). Gosto mais da parte que ninguém vê: regra de negócio,
-                        banco de dados, integração entre sistemas.
+                        banco de dados e integração entre sistemas.
                     </p>
                     <p>
-                        Meu principal projeto é o Vendly. Ele começou como um bot de WhatsApp e virou um sistema
-                        com painel, controle de mesas, multiempresa e deploy num servidor Linux. No caminho aprendi
-                        uma coisa importante sobre IA: <strong>nunca confiar no número que ela calcula</strong>.
-                        Por isso, no Vendly, preço, total e troco são sempre recalculados pelo código a partir do cardápio real.
+                        Hoje atuo remotamente como estagiário em <strong>Engenharia de Software e Produto na TRAG</strong>,
+                        trabalhando com <strong>Node.js, Python e AWS</strong>. Nos meus projetos pessoais — como o
+                        <strong>Vendly</strong>, o <strong>ATLAS</strong> e o <strong>AgroShield</strong> — aplico uma regra simples sobre IA:
+                        <strong>nunca confiar no número ou na decisão crítica que o modelo gera</strong>. Preço, estoque, limites físicos e segurança são sempre validados pelo código e pelo banco de dados.
                     </p>
                     <p>
-                        Depois criei o <strong>ATLAS</strong> — um framework de Red Team automatizado com 3 baterias de ataque (Controle de Acesso, XSS e Prompt Injection na IA) — pra auditar o próprio Vendly direto no banco de dados. Ele encontrou falhas reais nas primeiras rodadas, eu corrigi, e hoje 16 das 17 sondas mapeadas são bloqueadas (com 0 falhas abertas e 1 checagem condicional de admin HTML).
+                        Venho aprofundando meus estudos em nuvem (<strong>AWS</strong>), <strong>cibersegurança</strong>
+                        e no protocolo <strong>MCP (Model Context Protocol)</strong>, conectando modelos de IA a ferramentas e dados reais com previsibilidade.
                     </p>
                     <p>
-                        No <strong>NASA Space Apps Challenge 2026</strong>, co-criei o <strong>AgroShield</strong> — assumindo o backend, as travas determinísticas da IA e o gateway SMS 2G — para cruzar dados de satélites da NASA com manuais da EMBRAPA e responder o produtor rural mesmo sem internet.
-                    </p>
-                    <p>
-                        Na disciplina de Análise e Projeto de Software da UTFPR, co-desenvolvi o <strong>Integra360</strong> para a <strong>Agência GV360</strong> — uma plataforma full-stack em NestJS, React, Prisma e PostgreSQL 16 com RBAC e integração às APIs do Google Ads e Meta Ads. Hoje levo essa base para o meu estágio remoto em <strong>Engenharia de Software e Produto na TRAG</strong>, atuando com <strong>Node.js, Python e AWS</strong>.
-                    </p>
-                    <p>
-                        Atualmente venho aprofundando meus estudos em nuvem (<strong>AWS</strong>),
-                        <strong>cibersegurança</strong>, <strong>Engenharia de Prompts</strong> e no protocolo
-                        <strong>MCP (Model Context Protocol)</strong> — conectando modelos de IA a ferramentas e dados reais com previsibilidade.
-                    </p>
-                    <p>
-                        Antes da programação, trabalhei um ano como jovem aprendiz na Havan, atendendo cliente.
-                        Isso me ajuda até hoje a entender quem vai usar o que eu construo. Fora do trabalho e da faculdade, também atuo no voluntariado pelo <strong>Lions Clubs International</strong> (ex-presidente e tesoureiro do Leo Clube Alpha Campo Mourão e <strong>Desenvolvedor Web</strong> para o Leo Clube Alpha e o Distrito LD-6).
+                        Antes da programação, trabalhei um ano como jovem aprendiz na Havan atendendo clientes,
+                        o que me ajuda até hoje a pensar em quem vai usar o sistema. Também atuo no voluntariado pelo
+                        <strong>Lions Clubs International</strong> — fui presidente e tesoureiro do Leo Clube Alpha Campo Mourão (membro desde 2024) e sou <strong>Desenvolvedor Web</strong> para o clube e para o Distrito LD-6.
                     </p>
                 </div>
                 <dl class="sobre-fatos revelar">
@@ -350,7 +341,6 @@
             <div class="filtros" role="group" aria-label="Filtrar projetos por tecnologia">
                 <button class="filtro ativo" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
                 <button class="filtro" type="button" data-filtro="node" aria-pressed="false">Node.js</button>
-                <button class="filtro" type="button" data-filtro="java" aria-pressed="false">Java</button>
                 <button class="filtro" type="button" data-filtro="python" aria-pressed="false">Python</button>
                 <button class="filtro" type="button" data-filtro="javascript" aria-pressed="false">JavaScript</button>
                 <button class="filtro" type="button" data-filtro="ia" aria-pressed="false">IA</button>
@@ -358,7 +348,7 @@
             </div>
 
             <!-- Projeto principal -->
-            <article class="projeto projeto-destaque revelar" data-tags="node ia">
+            <article class="projeto projeto-destaque revelar" data-tags="node javascript ia">
                 <a class="projeto-imagem" href="https://meuvendly.com.br" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
                     <img src="assets/img/vendly.jpg" width="1280" height="800" alt="Página inicial e simulação de pedido no WhatsApp do sistema Vendly" loading="lazy">
                 </a>
@@ -387,11 +377,11 @@
                         <li>Saída da IA em JSON estruturado (tool use) pra evitar respostas inconsistentes</li>
                         <li>Multiempresa com dados isolados por cliente, login de atendente e planos</li>
                         <li>PostgreSQL com transações e trava de linha pra pedidos simultâneos na mesma mesa</li>
-                        <li>Deploy em VPS Linux com Docker e pm2; validado em piloto num restaurante local e hoje em avaliação no Hotel Tecnológico da UTFPR</li>
-                        <li>Auditado pelo <a href="#atlas">ATLAS</a>, meu red team: 16 de 17 sondas bloqueadas (0 falhas abertas, incluindo Prompt Injection na IA)</li>
+                        <li>Deploy em VPS Linux com pm2; validado em piloto num restaurante local e hoje em avaliação no Hotel Tecnológico da UTFPR</li>
+                        <li>Auditado pelo <a href="#atlas">ATLAS</a>: falhas reais encontradas nas primeiras rodadas, todas corrigidas e cobertas por testes no CI</li>
                     </ul>
                     <ul class="etiquetas" role="list">
-                        <li>Node.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Docker</li><li>API da Anthropic</li><li>Evolution API</li>
+                        <li>Node.js</li><li>JavaScript</li><li>PostgreSQL</li><li>API da Anthropic</li><li>Evolution API</li>
                     </ul>
                     <div class="projeto-links">
                         <a class="botao botao-primario botao-pequeno" href="https://meuvendly.com.br" target="_blank" rel="noopener" aria-label="Ver site do Vendly">Ver site</a>
@@ -401,9 +391,9 @@
             </article>
 
             <!-- Segundo destaque: o red team do Vendly -->
-            <article class="projeto projeto-destaque revelar" id="atlas" data-tags="node seguranca ia">
+            <article class="projeto projeto-destaque revelar" id="atlas" data-tags="node javascript seguranca ia">
                 <a class="projeto-imagem" href="atlas-painel.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                    <img src="assets/img/atlas-v2.svg" width="1280" height="800" alt="Painel executivo do ATLAS v2 mostrando 16 de 17 sondas defendidas" loading="lazy">
+                    <img src="assets/img/atlas-v2.svg" width="1280" height="800" alt="Painel executivo do ATLAS v2" loading="lazy">
                 </a>
                 <div class="projeto-corpo">
                     <p class="projeto-rotulo">Segurança &amp; AI Red Team · v2</p>
@@ -424,7 +414,7 @@
                     </div>
                     <ul class="projeto-pontos" role="list">
                         <li><strong>17 sondas em 3 baterias:</strong> Controle de Acesso/IDOR, XSS/Injeção e <strong>Prompt Injection em Agentes de IA</strong> (preço a R$ 0,01, pedido sem pagamento, vazamento de prompt)</li>
-                        <li>As primeiras rodadas acharam <strong>falhas reais</strong>; corrigi no Vendly e hoje <strong>16 das 17 sondas são bloqueadas</strong> com <strong>0 falhas abertas</strong> (1 checagem condicional de admin HTML; não substitui um pentest completo)</li>
+                        <li>As primeiras rodadas encontraram <strong>falhas reais</strong>; todas foram corrigidas no Vendly e hoje são verificadas continuamente sem falsos positivos</li>
                         <li>Arquitetura desacoplada por adaptadores, com <strong>58 testes automatizados</strong> rodando em CI/CD (GitHub Actions) e painel interativo offline-first</li>
                     </ul>
                     <ul class="etiquetas" role="list">
@@ -443,7 +433,7 @@
                     <img src="assets/img/agroshield.jpg" width="1280" height="720" alt="Painel do AgroShield analisando talhão agrícola em Campo Mourão via satélite da NASA" loading="lazy">
                 </a>
                 <div class="projeto-corpo">
-                    <p class="projeto-rotulo">Co-criado no NASA Space Apps 2026 · Backend, IA Determinística &amp; SMS 2G</p>
+                    <p class="projeto-rotulo">NASA Space Apps 2026 · Exposição AgroShow (UTFPR) · Backend &amp; SMS 2G</p>
                     <h3>AgroShield</h3>
                     <p class="projeto-descricao">
                         Plataforma de decisão agronômica co-criada em equipe que cruza dados de satélites da NASA
@@ -463,10 +453,10 @@
                     <ul class="projeto-pontos" role="list">
                         <li><strong>Trava determinística antes e depois do LLM:</strong> limites físicos dos manuais da EMBRAPA (vento, umidade e clima) bloqueiam recomendações de risco antes da IA responder</li>
                         <li><strong>Funciona sem internet via SMS 2G:</strong> disparo ativo e webhook conversacional que responde o produtor em até 150 caracteres onde não há sinal de dados</li>
-                        <li><strong>Confiabilidade e testes:</strong> cruza múltiplas fontes climáticas da NASA com <strong>49 testes automatizados</strong> no backend (detalhes matemáticos no README)</li>
+                        <li><strong>Confiabilidade e testes:</strong> cruza múltiplas fontes climáticas da NASA com <strong>49 testes automatizados</strong> no backend</li>
                     </ul>
                     <ul class="etiquetas" role="list">
-                        <li>Node.js</li><li>TypeScript</li><li>React</li><li>PostgreSQL</li><li>NASA APIs</li><li>Cadeia de Markov</li><li>SMS 2G</li>
+                        <li>Node.js</li><li>TypeScript</li><li>React</li><li>PostgreSQL</li><li>NASA APIs</li><li>SMS 2G</li>
                     </ul>
                     <div class="projeto-links">
                         <a class="botao botao-primario botao-pequeno" href="https://github.com/heitor1240/AgroShield" target="_blank" rel="noopener">Ver código e documentação</a>
@@ -510,13 +500,13 @@
                 </div>
             </article>
 
-            <!-- Projeto recente: LifeOS -->
+            <!-- Projeto em desenvolvimento: LifeOS -->
             <article class="projeto projeto-destaque revelar" id="lifeos" data-tags="ia javascript">
-                <a class="projeto-imagem" href="https://github.com/joaopedrolimadejesus95-beep/LifeOs" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <div class="projeto-imagem">
                     <img src="assets/img/lifeos.jpg" width="1280" height="800" alt="Capa do LifeOS mostrando o aplicativo adaptativo de rotina no notebook e no celular" loading="lazy">
-                </a>
+                </div>
                 <div class="projeto-corpo">
-                    <p class="projeto-rotulo">App Mobile &amp; Web · Expo + IA</p>
+                    <p class="projeto-rotulo">App Mobile &amp; Web · Expo + IA · Em desenvolvimento</p>
                     <h3>LifeOS — Rotina Adaptativa</h3>
                     <p class="projeto-descricao">
                         Aplicativo web e mobile para organização adaptativa de rotina (trabalho, estudos, treinos e modo foco),
@@ -531,121 +521,35 @@
                         <li>TypeScript</li><li>Expo</li><li>Supabase</li><li>API do Gemini</li><li>Open-Meteo</li>
                     </ul>
                     <div class="projeto-links">
-                        <a class="botao botao-contorno botao-pequeno" href="https://github.com/joaopedrolimadejesus95-beep/LifeOs" target="_blank" rel="noopener" aria-label="Código do LifeOS no GitHub">Ver código</a>
+                        <span class="botao botao-contorno botao-pequeno" aria-disabled="true">Em desenvolvimento</span>
                     </div>
                 </div>
             </article>
 
-            <!-- Grade 2 colunas: projetos de arquitetura & DevSecOps -->
-            <div class="projetos-grade">
-                <article class="projeto revelar" id="ai-office" data-tags="node ia seguranca">
-                    <a class="projeto-imagem" href="https://escritorio-de-agentes-ten.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                        <img src="assets/img/ai-office-studio.jpg" width="1024" height="480" alt="Escritório 3D do AI Office Studio com estações de agentes especializados em tempo real" loading="lazy">
-                    </a>
-                    <div class="projeto-corpo">
-                        <p class="projeto-rotulo">Orquestração Multiagente · 3D &amp; AppSec</p>
-                        <h3>AI Office Studio</h3>
-                        <p class="projeto-descricao">
-                            Escritório 3D multiagente: 6 agentes executam um plano em DAG com validação via Zod,
-                            <em>quality gates</em> humanos e segurança aplicada (AES-256-GCM, <code>scrypt</code>, anti-SSRF e Socket.io).
-                        </p>
-                        <ul class="etiquetas" role="list">
-                            <li>Node.js</li><li>TypeScript</li><li>Socket.io</li><li>Zod</li><li>PostgreSQL</li><li>Three.js</li>
-                        </ul>
-                        <div class="projeto-links">
-                            <a class="link-seta" href="https://escritorio-de-agentes-ten.vercel.app" target="_blank" rel="noopener" aria-label="Ver no ar o AI Office Studio">Ver no ar</a>
-                            <a class="link-seta" href="https://github.com/joaopedrolimadejesus95-beep/escritorio-de-agentes" target="_blank" rel="noopener" aria-label="Código do AI Office Studio no GitHub">Código</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="projeto revelar" id="commitguard" data-tags="python ia seguranca">
-                    <a class="projeto-imagem projeto-capa capa-atlas" href="https://github.com/joaopedrolimadejesus95-beep/Commit-Guard" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                        <pre>$ python main.py --fail-on alta
+            <!-- DevSecOps: CommitGuard -->
+            <article class="projeto projeto-destaque revelar" id="commitguard" data-tags="python ia seguranca">
+                <a class="projeto-imagem projeto-capa capa-atlas" href="https://github.com/joaopedrolimadejesus95-beep/Commit-Guard" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <pre>$ python main.py --fail-on alta
 <span class="c-alerta">[diff]</span> src/orders.ts (+42 / -8)
 <span class="c-erro">[ALTA · Segurança]</span> SQL concatenado na linha 28
 <span class="c-alerta">[MEDIA · Performance]</span> Query N+1 no loop
 <span class="c-ok">[CI Gate]</span> PR bloqueado (exit 1)</pre>
-                    </a>
-                    <div class="projeto-corpo">
-                        <p class="projeto-rotulo">DevSecOps &amp; Code Review Automatizado</p>
-                        <h3>CommitGuard</h3>
-                        <p class="projeto-descricao">
-                            CLI e GitHub Action que analisa o <code>git diff</code> com Google Gemini em JSON Schema
-                            detectando SQLi, XSS, vazamento de chaves e queries N+1, bloqueando PRs via <code>--fail-on</code>.
-                        </p>
-                        <ul class="etiquetas" role="list">
-                            <li>Python</li><li>API do Gemini</li><li>JSON Schema</li><li>GitHub Actions</li><li>AppSec</li>
-                        </ul>
-                        <div class="projeto-links">
-                            <a class="link-seta" href="https://github.com/joaopedrolimadejesus95-beep/Commit-Guard" target="_blank" rel="noopener" aria-label="Código do CommitGuard no GitHub">Ver código e Action</a>
-                        </div>
+                </a>
+                <div class="projeto-corpo">
+                    <p class="projeto-rotulo">DevSecOps &amp; Code Review Automatizado</p>
+                    <h3>CommitGuard</h3>
+                    <p class="projeto-descricao">
+                        CLI e GitHub Action que analisa o <code>git diff</code> com Google Gemini em JSON Schema
+                        detectando SQLi, XSS, vazamento de chaves e queries N+1, bloqueando PRs via <code>--fail-on</code>.
+                    </p>
+                    <ul class="etiquetas" role="list">
+                        <li>Python</li><li>API do Gemini</li><li>JSON Schema</li><li>GitHub Actions</li><li>AppSec</li>
+                    </ul>
+                    <div class="projeto-links">
+                        <a class="botao botao-primario botao-pequeno" href="https://github.com/joaopedrolimadejesus95-beep/Commit-Guard" target="_blank" rel="noopener" aria-label="Código do CommitGuard no GitHub">Ver código e Action</a>
                     </div>
-                </article>
-            </div>
-
-            <details class="outros-projetos">
-                <summary class="outros-titulo">Ver outros projetos de estudo (5)</summary>
-                <div class="outros-lista">
-                    <article class="projeto projeto-compacto revelar" data-tags="java">
-                        <div class="projeto-compacto-info">
-                            <h4>Mentora</h4>
-                            <p>App de hábitos e estudos com cálculo de streak e XP em Java 21, Spring Boot e SQL puro via JDBC (Controller → Service → DAO).</p>
-                        </div>
-                        <ul class="etiquetas" role="list"><li>Java 21</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
-                        <div class="projeto-links">
-                            <a class="link-seta" href="https://github.com/joaopedrolimadejesus95-beep/MentoraPrototipo" target="_blank" rel="noopener" aria-label="Código do Mentora no GitHub">Código</a>
-                        </div>
-                    </article>
-
-                    <article class="projeto projeto-compacto revelar" data-tags="node javascript">
-                        <div class="projeto-compacto-info">
-                            <h4>NectarNotes</h4>
-                            <p>Plataforma temática de música em Node.js com autenticação, playlists, pet virtual e persistência em SQLite.</p>
-                        </div>
-                        <ul class="etiquetas" role="list"><li>Node.js</li><li>SQLite</li><li>JavaScript</li></ul>
-                        <div class="projeto-links">
-                            <a class="link-seta" href="https://nectar-notes-flax.vercel.app" target="_blank" rel="noopener" aria-label="Ver no ar o NectarNotes">Ver no ar</a>
-                            <a class="link-seta" href="https://github.com/joaopedrolimadejesus95-beep/Nectar-Notes" target="_blank" rel="noopener" aria-label="Código do NectarNotes no GitHub">Código</a>
-                        </div>
-                    </article>
-
-                    <article class="projeto projeto-compacto revelar" data-tags="javascript java">
-                        <div class="projeto-compacto-info">
-                            <h4>Sistema Acadêmico Web</h4>
-                            <p>Portais de aluno, professor e coordenação portados de Java console para web.</p>
-                        </div>
-                        <ul class="etiquetas" role="list"><li>JavaScript</li><li>Java</li></ul>
-                        <div class="projeto-links">
-                            <a class="link-seta" href="https://sistema-academico-web.vercel.app" target="_blank" rel="noopener" aria-label="Ver no ar o Sistema Acadêmico Web">Ver no ar</a>
-                            <a class="link-seta" href="https://github.com/joaopedrolimadejesus95-beep/Sistema-Academico-WEB" target="_blank" rel="noopener" aria-label="Código do Sistema Acadêmico Web no GitHub">Código</a>
-                        </div>
-                    </article>
-
-                    <article class="projeto projeto-compacto revelar" data-tags="python ia">
-                        <div class="projeto-compacto-info">
-                            <h4>Genius IA</h4>
-                            <p>Chatbot em Flask com detecção prévia de intenção e análise de imagem via Gemini.</p>
-                        </div>
-                        <ul class="etiquetas" role="list"><li>Python</li><li>Flask</li><li>Gemini</li></ul>
-                        <div class="projeto-links">
-                            <a class="link-seta" href="https://github.com/joaopedrolimadejesus95-beep/genius.ia" target="_blank" rel="noopener" aria-label="Código do Genius IA no GitHub">Código</a>
-                        </div>
-                    </article>
-
-                    <article class="projeto projeto-compacto revelar" data-tags="javascript">
-                        <div class="projeto-compacto-info">
-                            <h4>Algoritmos JS</h4>
-                            <p>Exercícios de lógica com testes no Node test runner que pegaram 3 bugs no código original.</p>
-                        </div>
-                        <ul class="etiquetas" role="list"><li>JavaScript</li><li>Node test runner</li></ul>
-                        <div class="projeto-links">
-                            <a class="link-seta" href="https://joaopedrolimadejesus95-beep.github.io/algoritmos-js/" target="_blank" rel="noopener" aria-label="Ver no ar o projeto Algoritmos JS">Ver no ar</a>
-                            <a class="link-seta" href="https://github.com/joaopedrolimadejesus95-beep/algoritmos-js" target="_blank" rel="noopener" aria-label="Código do Algoritmos JS no GitHub">Código</a>
-                        </div>
-                    </article>
                 </div>
-            </details>
+            </article>
             <p class="filtro-vazio" hidden>Nenhum projeto com esse filtro.</p>
         </section>
 
@@ -769,7 +673,6 @@
                 <div class="certificado cert-dio revelar">
                     <h3>DIO</h3>
                     <ul role="list">
-                        <li>Boas-vindas ao Bootcamp AWS - Cibersegurança <span>nov/2026</span></li>
                         <li>Introdução à Engenharia de Prompts <span>nov/2026</span></li>
                         <li>Fundamentos da IA Moderna <span>jun/2026</span></li>
                     </ul>
